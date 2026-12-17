@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { getProgrammeBySlug, programmes } from "@/data/programmes";
 import { ProgrammeExplorer } from "@/components/ProgrammeExplorer";
 import { ApplyTriggerButton } from "@/components/ApplyModalProvider";
+import { assetPath } from "@/lib/assetPath";
 
 export function generateStaticParams() {
   return programmes.map((p) => ({ slug: p.slug }));
@@ -78,7 +79,7 @@ async function ProgrammeDetailContent({
       <section
         className="relative bg-cover bg-center text-white"
         style={{
-          backgroundImage: `url('/images/generated/hero-learners.jpg')`,
+          backgroundImage: `url('${assetPath("/images/generated/hero-learners.jpg")}')`,
         }}
       >
         <div className="bg-[#172243]/85 py-14 lg:py-20">

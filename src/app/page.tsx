@@ -11,6 +11,7 @@ import { homeContent } from "@/data/homeContent";
 import { programmes } from "@/data/programmes";
 import { siteConfig } from "@/data/siteConfig";
 import { ApplyTriggerButton } from "@/components/ApplyModalProvider";
+import { assetPath } from "@/lib/assetPath";
 
 const campusInsightPhotos = [
   { alt: "Campus Activity", image: "/images/campus/campus1.png" },
@@ -85,7 +86,7 @@ export default function HomePage() {
           <div className="lg:col-span-6">
             <div className="overflow-hidden rounded-xl border border-[#dce3f5] bg-white p-2 shadow-sm">
               <img
-                src="/images/hero-collage.jpg"
+                src={assetPath("/images/hero-collage.jpg")}
                 alt="Study Anywhere, Study Anytime with AdtU Online"
                 className="aspect-[16/10] w-full rounded-lg object-cover"
               />
@@ -100,7 +101,7 @@ export default function HomePage() {
           <div className="lg:col-span-5">
             <div className="overflow-hidden rounded-xl border border-[#e6e3f1] shadow-xs">
               <img
-                src="/images/generated/campus-overview.jpg"
+                src={assetPath("/images/generated/campus-overview.jpg")}
                 alt="Assam down town University Campus"
                 className="aspect-[16/10] w-full object-cover"
               />
@@ -133,7 +134,7 @@ export default function HomePage() {
               >
                 <div className="h-44 shrink-0 overflow-hidden rounded-lg bg-[#eef2ff] sm:h-auto sm:w-44">
                   <img
-                    src={prog.image}
+                    src={assetPath(prog.image)}
                     alt={prog.shortTitle}
                     className="h-full w-full object-cover"
                   />
@@ -192,7 +193,7 @@ export default function HomePage() {
                 className="flex h-24 items-center justify-center rounded-xl border border-[#e6e3f1] bg-white p-3 shadow-xs transition hover:border-[#3b5bdb]"
               >
                 <img
-                  src={item.image}
+                  src={assetPath(item.image)}
                   alt={item.label}
                   className="max-h-14 w-auto object-contain"
                 />
@@ -302,7 +303,7 @@ export default function HomePage() {
             {/* Row 1: Wide (6) + Medium (3) + Medium (3) */}
             <div className="group relative overflow-hidden rounded-xl border border-[#e6e3f1] bg-white shadow-xs lg:col-span-6">
               <img
-                src={campusInsightPhotos[0].image}
+                src={assetPath(campusInsightPhotos[0].image)}
                 alt={campusInsightPhotos[0].alt}
                 className="h-64 w-full object-cover transition duration-300 group-hover:scale-105 lg:h-72"
               />
@@ -315,7 +316,7 @@ export default function HomePage() {
 
             <div className="group relative overflow-hidden rounded-xl border border-[#e6e3f1] bg-white shadow-xs lg:col-span-3">
               <img
-                src={campusInsightPhotos[1].image}
+                src={assetPath(campusInsightPhotos[1].image)}
                 alt={campusInsightPhotos[1].alt}
                 className="h-64 w-full object-cover transition duration-300 group-hover:scale-105 lg:h-72"
               />
@@ -328,7 +329,7 @@ export default function HomePage() {
 
             <div className="group relative overflow-hidden rounded-xl border border-[#e6e3f1] bg-white shadow-xs lg:col-span-3">
               <img
-                src={campusInsightPhotos[2].image}
+                src={assetPath(campusInsightPhotos[2].image)}
                 alt={campusInsightPhotos[2].alt}
                 className="h-64 w-full object-cover transition duration-300 group-hover:scale-105 lg:h-72"
               />
@@ -342,7 +343,7 @@ export default function HomePage() {
             {/* Row 2: Compact (3) + Medium (4) + Wide (5) */}
             <div className="group relative overflow-hidden rounded-xl border border-[#e6e3f1] bg-white shadow-xs lg:col-span-3">
               <img
-                src={campusInsightPhotos[3].image}
+                src={assetPath(campusInsightPhotos[3].image)}
                 alt={campusInsightPhotos[3].alt}
                 className="h-56 w-full object-cover transition duration-300 group-hover:scale-105"
               />
@@ -355,7 +356,7 @@ export default function HomePage() {
 
             <div className="group relative overflow-hidden rounded-xl border border-[#e6e3f1] bg-white shadow-xs lg:col-span-4">
               <img
-                src={campusInsightPhotos[4].image}
+                src={assetPath(campusInsightPhotos[4].image)}
                 alt={campusInsightPhotos[4].alt}
                 className="h-56 w-full object-cover transition duration-300 group-hover:scale-105"
               />
@@ -368,7 +369,7 @@ export default function HomePage() {
 
             <div className="group relative overflow-hidden rounded-xl border border-[#e6e3f1] bg-white shadow-xs sm:col-span-2 lg:col-span-5">
               <img
-                src={campusInsightPhotos[5].image}
+                src={assetPath(campusInsightPhotos[5].image)}
                 alt={campusInsightPhotos[5].alt}
                 className="h-56 w-full object-cover transition duration-300 group-hover:scale-105"
               />
@@ -434,13 +435,13 @@ export default function HomePage() {
           <div className="relative flex items-center bg-white lg:col-span-6">
             <div className="relative h-64 w-full lg:h-full">
               <img
-                src="/images/generated/hero-learners.jpg"
+                src={assetPath("/images/generated/hero-learners.jpg")}
                 alt="Admissions advisor"
                 className="h-full w-3/4 object-cover"
               />
               <div className="absolute right-0 top-1/2 w-1/2 -translate-y-1/2 border-4 border-white bg-white shadow-lg">
                 <img
-                  src="/images/generated/study-workspace.jpg"
+                  src={assetPath("/images/generated/study-workspace.jpg")}
                   alt="Online learning session"
                   className="aspect-[16/10] w-full object-cover"
                 />

@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { Download, Mail, MapPin, Phone } from "lucide-react";
 import { siteConfig } from "@/data/siteConfig";
+import { assetPath } from "@/lib/assetPath";
 
 export function Footer() {
   return (
@@ -12,7 +13,7 @@ export function Footer() {
           <div>
             <div className="inline-flex items-center rounded-xl bg-white px-4 py-2.5 shadow-xs">
               <img
-                src="/images/brand/Online_adtu_Logo1.svg"
+                src={assetPath("/images/brand/Online_adtu_Logo1.svg")}
                 alt={siteConfig.universityFullName}
                 className="h-10 w-auto"
               />

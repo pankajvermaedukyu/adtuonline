@@ -8,6 +8,7 @@ import {
   leadershipProfiles,
 } from "@/data/pagesContent";
 import { TeamAccordions } from "@/components/TeamAccordions";
+import { assetPath } from "@/lib/assetPath";
 
 const metaMap: Record<string, { title: string; breadcrumb: string; subtitle: string }> = {
   cdoe: {
@@ -102,7 +103,7 @@ async function AboutSubPageContent({
         <section
           className="relative bg-cover bg-center text-white"
           style={{
-            backgroundImage: `url('/images/generated/campus-overview.jpg')`,
+            backgroundImage: `url('${assetPath("/images/generated/campus-overview.jpg")}')`,
           }}
         >
           <div className="flex min-h-[260px] items-center bg-[#142136]/75 py-16 lg:min-h-[340px] lg:py-20">
@@ -148,7 +149,7 @@ async function AboutSubPageContent({
             <div className="lg:col-span-6">
               <div className="overflow-hidden rounded-xl border border-[#E2E8F0]">
                 <img
-                  src="/images/cdoe-overview.jpg"
+                  src={assetPath("/images/cdoe-overview.jpg")}
                   alt="Assam down town University Campus"
                   className="aspect-[16/10] w-full object-cover"
                 />
@@ -367,7 +368,7 @@ async function AboutSubPageContent({
         <section
           className="relative bg-cover bg-center text-white"
           style={{
-            backgroundImage: `url('/images/generated/campus-overview.jpg')`,
+            backgroundImage: `url('${assetPath("/images/generated/campus-overview.jpg")}')`,
           }}
         >
           <div className="flex min-h-[260px] items-center bg-[#162238]/75 py-16 lg:min-h-[340px] lg:py-20">
@@ -403,7 +404,7 @@ async function AboutSubPageContent({
             <div className="lg:col-span-7">
               <div className="overflow-hidden rounded-xl border border-[#E2E8F0]">
                 <img
-                  src="/images/generated/hero-learners.jpg"
+                  src={assetPath("/images/generated/hero-learners.jpg")}
                   alt="Students learning together"
                   className="aspect-[16/10] w-full object-cover"
                 />
@@ -504,7 +505,7 @@ async function AboutSubPageContent({
         <section
           className="relative bg-cover bg-center text-white"
           style={{
-            backgroundImage: `url('/images/generated/campus-overview.jpg')`,
+            backgroundImage: `url('${assetPath("/images/generated/campus-overview.jpg")}')`,
           }}
         >
           <div className="flex min-h-[260px] items-center bg-[#162238]/75 py-16 lg:min-h-[340px] lg:py-20">
@@ -563,7 +564,7 @@ async function AboutSubPageContent({
         <section
           className="relative bg-cover bg-center text-white"
           style={{
-            backgroundImage: `url('/images/generated/campus-overview.jpg')`,
+            backgroundImage: `url('${assetPath("/images/generated/campus-overview.jpg")}')`,
           }}
         >
           <div className="flex min-h-[260px] items-center bg-[#162238]/75 py-16 lg:min-h-[340px] lg:py-20">
@@ -596,7 +597,7 @@ async function AboutSubPageContent({
                 >
                   {leader.image ? (
                     <img
-                      src={leader.image}
+                      src={assetPath(leader.image)}
                       alt={leader.name}
                       className="h-64 w-full object-cover object-top"
                     />
@@ -651,7 +652,7 @@ async function AboutSubPageContent({
         <section
           className="relative bg-cover bg-center text-white"
           style={{
-            backgroundImage: `url('/images/generated/campus-overview.jpg')`,
+            backgroundImage: `url('${assetPath("/images/generated/campus-overview.jpg")}')`,
           }}
         >
           <div className="flex min-h-[260px] items-center bg-[#0A1226]/55 py-16 lg:min-h-[340px] lg:py-20">
@@ -685,7 +686,7 @@ async function AboutSubPageContent({
                 >
                   <div className="mx-auto aspect-square w-full overflow-hidden rounded-lg bg-[#F0F2F7]">
                     <img
-                      src={person.image}
+                      src={assetPath(person.image)}
                       alt={person.name}
                       className="h-full w-full object-cover object-top"
                     />
@@ -749,7 +750,7 @@ async function AboutSubPageContent({
       <section
         className="relative bg-cover bg-center text-white"
         style={{
-          backgroundImage: `url('/images/generated/campus-overview.jpg')`,
+          backgroundImage: `url('${assetPath("/images/generated/campus-overview.jpg")}')`,
         }}
       >
         <div className="flex min-h-[260px] items-center bg-[#0A1226]/55 py-16 lg:min-h-[340px] lg:py-20">

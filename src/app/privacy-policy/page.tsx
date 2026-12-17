@@ -1,5 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
+import { assetPath } from "@/lib/assetPath";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -118,7 +119,7 @@ export default function PrivacyPolicyPage() {
       <section
         className="relative bg-cover bg-center text-white"
         style={{
-          backgroundImage: `url('/images/generated/campus-overview.jpg')`,
+          backgroundImage: `url('${assetPath("/images/generated/campus-overview.jpg")}')`,
         }}
       >
         <div className="bg-[#0A1226]/55 py-20 lg:py-24">

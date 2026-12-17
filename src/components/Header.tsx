@@ -6,6 +6,7 @@ import { ChevronDown, Menu, X } from "lucide-react";
 import { siteConfig } from "@/data/siteConfig";
 import { mainNavigation } from "@/data/navigation";
 import { ApplyTriggerButton } from "@/components/ApplyModalProvider";
+import { assetPath } from "@/lib/assetPath";
 
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -34,7 +35,7 @@ export function Header() {
           {/* Brand Logo */}
           <Link href="/" className="flex shrink-0 items-center gap-2.5">
             <img
-              src="/images/brand/AdtU-Online-logo.svg"
+              src={assetPath("/images/brand/AdtU-Online-logo.svg")}
               alt={siteConfig.brandName}
               className="h-10 w-auto"
             />

@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/PageHeader";
+import { assetPath } from "@/lib/assetPath";
 
 export const metadata: Metadata = {
   title: "Student LMS Login",
@@ -20,7 +21,7 @@ export default function StudentLoginPage() {
         <form className="max-w-md space-y-4 rounded-2xl border border-[#e6e3f1] bg-white p-6 shadow-sm sm:p-8">
           <div className="flex justify-center pb-2">
             <img
-              src="/images/brand/AdtU-Online-logo.svg"
+              src={assetPath("/images/brand/AdtU-Online-logo.svg")}
               alt="AdtU Online"
               className="h-11 w-auto"
             />
